@@ -74,12 +74,11 @@ footer{margin-top:auto;padding-top:24px;padding-bottom:14px}
 }
 
 
-/* Corrección de layout: cabecera incluida dentro de la altura visible */
-.layout{height:100vh;height:100dvh;min-height:0;overflow:hidden}
-main{height:100%;min-height:0;flex:1 1 0}
-.content{height:calc(100% - 66px);min-height:0;flex:1 1 auto;overflow-y:auto;overscroll-behavior:contain}
+/* Layout adaptable: evita recortes en pantallas altas, bajas y orientaciones distintas */
+.layout{height:auto;min-height:100vh;min-height:100dvh;overflow:visible}
+main{height:auto;min-height:100vh;min-height:100dvh;min-width:0;flex:1 1 auto}
+.content{height:auto;min-height:calc(100vh - 66px);min-height:calc(100dvh - 66px);flex:1 0 auto;overflow:visible;overscroll-behavior:auto}
 footer{flex-shrink:0;margin-top:auto}
 @media(max-width:760px){
-  .content{height:calc(100% - 56px);min-height:0}
-  footer{margin-top:auto}
+  .content{height:auto;min-height:calc(100vh - 56px);min-height:calc(100dvh - 56px)}
 }
