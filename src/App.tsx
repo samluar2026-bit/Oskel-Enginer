@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from "react";
+import type { RefObject } from "react";
 import {
   Sparkles, Plus, MessageSquare, Folder, Settings, ArrowUp, Paperclip,
   Globe, Code2, FileSearch, Compass, PanelLeft, ChevronDown, AudioLines,
@@ -182,7 +183,7 @@ type ComposerProps = {
   setPrompt: (value: string) => void;
   selectedFile: File | null;
   setSelectedFile: (file: File | null) => void;
-  fileInput: React.RefObject<HTMLInputElement | null>;
+  fileInput: RefObject<HTMLInputElement | null>;
   sendMessage: () => void;
   modelOpen: boolean;
   setModelOpen: (value: boolean) => void;
