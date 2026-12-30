@@ -83,25 +83,3 @@ footer{flex-shrink:0;margin-top:auto}
   .content{height:calc(100% - 56px);min-height:0}
   footer{margin-top:auto}
 }
-
-
-/* Ajustes exclusivos para tablet en orientación horizontal */
-@media (orientation: landscape) and (min-width: 761px) and (max-height: 900px) {
-  .content{
-    justify-content:space-between;
-    padding:clamp(14px,2.8vh,26px) 28px 10px;
-    gap:clamp(8px,1.8vh,16px);
-  }
-  .hero-symbol{width:42px;height:42px;margin-bottom:9px}
-  .hero-symbol svg{width:22px;height:22px}
-  .hero h1{font-size:clamp(29px,4.4vh,36px);margin:8px 0 6px}
-  .hero p{font-size:11px}
-  .ideas{margin:clamp(10px,1.8vh,17px) 0;gap:9px}
-  .idea{min-height:78px;padding:10px}
-  .idea>span{width:26px;height:26px;margin-bottom:7px}
-  .idea b{font-size:10px}
-  .idea small{font-size:9px}
-  .composer{padding:9px 12px 8px}
-  .composer textarea{min-height:38px}
-  footer{padding-top:9px;padding-bottom:8px}
-}
